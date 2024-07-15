@@ -5,3 +5,4 @@
   - Fixed in [vmware/go-vcloud-director#588](https://github.com/vmware/go-vcloud-director/pull/588)
 - [Adds missing fields](https://github.com/vmware/go-vcloud-director/issues/367) in the `QueryResultVappTemplateType` type
   - Fixed in [vmware/go-vcloud-director#511](https://github.com/vmware/go-vcloud-director/pull/511)
+- Add fields to `NetworkConfiguration` and `QueryResultVAppRecordType` to expose External IP and Description on the vApp.
